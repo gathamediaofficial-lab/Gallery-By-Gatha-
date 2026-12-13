@@ -1,0 +1,6 @@
+{
+  "name": "Gallery",
+  "description": "Gallery by Gatha Media — Minimal, powerful, 100% offline Android photo gallery with non-destructive photo editor, Media3 video player and trimmer, AES-256 encrypted private vault, smart local insights, and full album management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
